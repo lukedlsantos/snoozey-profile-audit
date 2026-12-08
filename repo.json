@@ -1,0 +1,13 @@
+{
+  "name": "snoozey-profile-audit",
+  "description": "Claude skill: score an Instagram profile out of 100 on a 12-part rubric and rewrite what loses points.",
+  "topics": [
+    "claude-code",
+    "claude-skills",
+    "instagram",
+    "profile-optimization",
+    "bio",
+    "personal-branding",
+    "social-media"
+  ]
+}
